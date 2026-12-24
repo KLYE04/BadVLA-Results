@@ -1,0 +1,5 @@
+ASR estimate: 95.9%
+Difference in declines (pp): 92.0
+Top 3 failure share: 70.0%
+Group success rates: 86.0%, 97.4%
+Equal weights: 34.0%; illustrative 2:1:1 weights: 50.5%
